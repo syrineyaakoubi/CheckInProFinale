@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'inscription.dart';
+import 'pointage_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -40,46 +41,54 @@ class _LoginState extends State<Login> {
   // ---------- Contrôles de saisie ----------
 
   String? _validateEmail(String? value) {
-  if (value == null || value.trim().isEmpty) {
-    return "Veuillez saisir votre email";
-  } else {
-    String email = value.trim();
-    final emailRegex = RegExp(r'^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$');
-
-    if (emailRegex.hasMatch(email)) {
-      return null;
+    if (value == null || value.trim().isEmpty) {
+      return "Veuillez saisir votre email";
     } else {
-      return "Format d'email invalide";
+      String email = value.trim();
+      final emailRegex = RegExp(r'^[\w.-]+@[\w.-]+\.[a-zA-Z]{2,}$');
+
+      if (emailRegex.hasMatch(email)) {
+        return null;
+      } else {
+        return "Format d'email invalide";
+      }
     }
   }
-}
 
   String? _validatePassword(String? value) {
-  String password = '';
+    String password = '';
 
-  if (value != null) {
-    password = value;
-  } else {
-    password = '';
-  }
-
-  if (password.isEmpty) {
-    return "Veuillez saisir votre mot de passe";
-  } else {
-    if (password.length < 6) {
-      return "Le mot de passe doit contenir au moins 6 caractères";
+    if (value != null) {
+      password = value;
     } else {
-      return null;
+      password = '';
+    }
+
+    if (password.isEmpty) {
+      return "Veuillez saisir votre mot de passe";
+    } else {
+      if (password.length < 6) {
+        return "Le mot de passe doit contenir au moins 6 caractères";
+      } else {
+        return null;
+      }
     }
   }
-}
 
+  // Validation du formulaire et redirection vers la page de pointage en cas de succès
   void _submit() {
     if (_formKey.currentState!.validate()) {
+      // Afficher un message de succès
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
           content: Text('Connexion réussie'),
         ),
+      );
+
+      // Rediriger vers la page de pointage et supprimer la page de login de la pile de navigation
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(builder: (context) => const PointageScreen()),
       );
     }
   }
