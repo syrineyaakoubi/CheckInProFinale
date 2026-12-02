@@ -1,0 +1,116 @@
+
+[
+  {
+    "type": "header",
+    "version": "5.2.1"
+  },
+  {
+    "type": "database",
+    "name": "integrationdb"
+  },
+  {
+    "type": "table",
+    "name": "utilisateur",
+    "database": "integrationdb",
+    "data": [
+      {
+        "id": "1",
+        "nom": "Yaakoubi",
+        "prenom": "Syrine",
+        "email": "syrineyaakoubi@gmail.com"
+      },
+      {
+        "id": "2",
+        "nom": "Chaweli",
+        "prenom": "Amine",
+        "email": "aminechaweli@gmail.com"
+      },
+      {
+        "id": "3",
+        "nom": "Bhiri",
+        "prenom": "Yassine",
+        "email": "yassinebhiri@gmail.com"
+      },
+      {
+        "id": "4",
+        "nom": "Sdiri",
+        "prenom": "Douaa",
+        "email": "douaasdiri@gmail.com"
+      },
+      {
+        "id": "5",
+        "nom": "Alouii",
+        "prenom": "Elaa",
+        "email": "elaaalouii@gmail.com"
+      },
+      {
+        "id": "6",
+        "nom": "Chorfi",
+        "prenom": "Haifa",
+        "email": "haifachorfi@gmail.com"
+      },
+      {
+        "id": "7",
+        "nom": "Rezgui",
+        "prenom": "Firase",
+        "email": "firasezgui@gmail.com"
+      }
+    ]
+  },
+  {
+    "type": "table",
+    "name": "pointage",
+    "database": "integrationdb",
+    "data": [
+      {
+        "id": "1",
+        "date": "2026-12-02",
+        "heure_debut": "08:52:00",
+        "heure_fin": "17:02:00",
+        "utilisateur_id": "1"
+      },
+      {
+        "id": "2",
+        "date": "2026-12-02",
+        "heure_debut": "07:55:00",
+        "heure_fin": "17:00:00",
+        "utilisateur_id": "2"
+      },
+      {
+        "id": "3",
+        "date": "2026-12-02",
+        "heure_debut": "08:25:00",
+        "heure_fin": "17:15:00",
+        "utilisateur_id": "3"
+      },
+      {
+        "id": "4",
+        "date": "2026-12-02",
+        "heure_debut": "08:05:00",
+        "heure_fin": "16:55:00",
+        "utilisateur_id": "4"
+      },
+      {
+        "id": "5",
+        "date": "2026-12-02",
+        "heure_debut": "08:40:00",
+        "heure_fin": "17:10:00",
+        "utilisateur_id": "5"
+      },
+      {
+        "id": "6",
+        "date": "2026-12-02",
+        "heure_debut": "08:00:00",
+        "heure_fin": "17:00:00",
+        "utilisateur_id": "6"
+      },
+      {
+        "id": "7",
+        "date": "2026-12-02",
+        "heure_debut": "08:18:00",
+        "heure_fin": "17:05:00",
+        "utilisateur_id": "7"
+      }
+    ]
+  }
+]
